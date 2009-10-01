@@ -1,0 +1,14 @@
+# Laws of Montana 2009, Chapter 79 (SB 25)
+
+CHAPTER NO. 79
+Ch. 79
+[SB 25]
+AN ACT ELIMINATING CERTAIN CONTINGENCIES RELATED TO
+VIOLATIONS, PENALTIES, AND WAIVERS UNDER THE COAL AND
+URANIUM MINE AND RECLAMATION LAWS; AND REPEALING
+SECTION 6, CHAPTER 486, LAWS OF 2005, AND SECTION 30, CHAPTER
+487, LAWS OF 2005.
+Be it enacted by the Legislature of the State of Montana:
+Section 1. Repealer. Section 6, Chapter 486, Laws of 2005, and section 30,
+Chapter 487, Laws of 2005, are repealed.
+Approved March 25, 2009
