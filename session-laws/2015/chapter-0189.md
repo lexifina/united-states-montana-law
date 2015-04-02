@@ -1,0 +1,16 @@
+# Laws of Montana 2015, Chapter 189 (SB 141)
+
+CHAPTER NO. 189
+Ch. 189
+[SB 141]
+AN ACT REPEALING THE TERMINATION OF A PROVISION ALLOWING
+CERTAIN RETIRED TEACHERS, SPECIALISTS, AND ADMINISTRATORS
+UNDER THE TEACHERS’ RETIREMENT SYSTEM TO BE REEMPLOYED
+IN CERTAIN CIRCUMSTANCES WITHOUT BEING SUBJECT TO THE
+STANDARD LIMITATIONS; AND PROVIDING AN IMMEDIATE
+EFFECTIVE DATE.
+Be it enacted by the Legislature of the State of Montana:
+Section 1. Repealer. Section 5, Chapter 129, Laws of 2009, and section 6,
+Chapter 238, Laws of 2013, are repealed.
+Section 2. Effective date.[This act] is effective on passage and approval.
+Approved April 2, 2015
