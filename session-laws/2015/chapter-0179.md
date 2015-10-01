@@ -1,0 +1,12 @@
+# Laws of Montana 2015, Chapter 179 (HB 396)
+
+CHAPTER NO. 179
+Ch. 179
+[HB 396]
+AN ACT REMOVING THE TERMINATION DATE FOR THE SMALL
+BUSINESS IMPACT ANALYSIS UNDER THE MONTANA
+ADMINISTRATIVE PROCEDURE ACT; AND REPEALING SECTION 6,
+CHAPTER 318, LAWS OF 2013.
+Be it enacted by the Legislature of the State of Montana:
+Section 1. Repealer. Section 6, Chapter 318, Laws of 2013, is repealed.
+Approved April 2, 2015
