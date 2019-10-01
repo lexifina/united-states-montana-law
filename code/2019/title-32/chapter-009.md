@@ -1,0 +1,2151 @@
+# TITLE 32. FINANCIAL INSTITUTIONS
+## CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-101 Short title and purpose
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Short Title And Purpose
+
+32-9-101 . Short title and purpose. (1) This part may be cited as the "Montana Mortgage Act".
+
+(2) The legislature recognizes that buying or financing a home is one of the largest, most complicated, and vitally important decisions facing consumers in Montana. Therefore, the legislature finds it desirable to license certain persons in the residential mortgage industry that are outside of the traditional banking industry and that have a direct involvement in consumers' financial welfare, including mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators, to promote honesty, education, and professionalism, to ensure the availability and diversity of residential mortgage funding, and to protect Montana consumers and the stability of Montana's economy.
+
+(3) The legislature finds that it is necessary to implement the federal Secure and Fair Enforcement for Mortgage Licensing Act of 2008 and, together with the residential mortgage industry, recognizes the importance of statewide participation in the NMLS. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 1, Ch. 516, L. 2003; amd. Sec. 1, Ch. 321, L. 2009; amd. Sec. 4, Ch. 317, L. 2011; amd. Sec. 1, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-102 License requirement -- registration
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## License Requirement -- Registration
+
+32-9-102 . License requirement -- registration. (1) Unless exempt under 32-9-104 , a person may not regularly engage in the business of a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator with respect to any residential mortgage loan unless licensed or registered under the provisions of this part through the NMLS.
+
+(2) A mortgage broker or mortgage lender may not employ or contract with any person required to be licensed under this part if the person is not licensed. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 2, Ch. 516, L. 2003; amd. Sec. 1, Ch. 301, L. 2005; amd. Sec. 2, Ch. 321, L. 2009; amd. Sec. 5, Ch. 317, L. 2011; amd. Sec. 2, Ch. 125, L. 2013; amd. Sec. 1, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-103 Definitions
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Definitions
+
+32-9-103 . Definitions. As used in this part, the following definitions apply:
+
+(1) "Administrative or clerical tasks" mean the receipt, collection, and distribution of information common for the processing or underwriting of a loan in the mortgage industry, without performing any analysis of the information, and communication with a consumer to obtain information necessary for the processing or underwriting of a residential mortgage loan.
+
+(2) "Advertising" means a commercial message in any medium, including social media and software, that promotes, either directly or indirectly, a residential mortgage loan transaction.
+
+(3) "Application" means a request, in any form, for an offer of residential mortgage loan terms or a response to a solicitation of an offer of residential mortgage loan terms and includes the information about the borrower that is customary or necessary in a decision on whether to make such an offer.
+
+(4) "Approved education course" means any course approved by the NMLS.
+
+(5) "Approved test provider" means any test provider approved by the NMLS.
+
+(6) "Bona fide not-for-profit entity" means an entity that:
+
+(a) maintains tax-exempt status under section 501(c)(3) or 501(c)(4) of the Internal Revenue Code, 26 U.S.C. 501(c)(3) or 501(c)(4);
+
+(b) promotes affordable housing or provides homeownership education or similar services;
+
+(c) conducts its activities in a manner that serves public or charitable purposes, rather than commercial purposes;
+
+(d) receives funding and revenue and charges fees in a manner that does not create incentives for the entity or its employees to act other than in the best interests of its clients;
+
+(e) compensates employees in a manner that does not create incentives for employees to act other than in the best interests of clients;
+
+(f) provides to or identifies for the borrower residential mortgage loans with terms that are favorable to the borrower and comparable to mortgage loans and housing assistance provided under government housing assistance programs. For purposes of this subsection (6)(f), for residential mortgage loans to have terms that are favorable to the borrower, the department shall determine that the terms are consistent with loan origination in a public or charitable context, rather than a commercial context.
+
+(g) is either certified by the U.S. department of housing and urban development or has received a community housing development organization designation as defined in 24 CFR 92.2.
+
+(7) "Bona fide third party" means a person that provides services relative to the origination of a residential mortgage loan. The term includes but is not limited to real estate appraisers and credit reporting agencies.
+
+(8) "Borrower" means a person seeking a residential mortgage loan or an obligor on a residential mortgage loan.
+
+(9) "Branch office" means a location at which a licensee conducts business other than a licensee's principal place of business. The location is considered a branch office if:
+
+(a) the address of the location appears on business cards, stationery, or advertising used by the entity;
+
+(b) the entity's name or advertising suggests that mortgages are made at the location;
+
+(c) the location is held out to the public as a licensee's place of business due to the actions of an employee or independent contractor of the entity; or
+
+(d) the location is controlled directly or indirectly by the entity.
+
+(10) (a) "Clerical or support duties" includes:
+
+(i) the receipt, collection, distribution, and analysis of information common for the processing or underwriting of a residential mortgage loan; and
+
+(ii) communicating with a consumer to obtain the information necessary for the processing or underwriting of a residential mortgage loan to the extent that the communication does not include offering or negotiating loan rates or terms or counseling consumers about residential mortgage loan rates or terms.
+
+(b) The term does not include:
+
+(i) taking a residential mortgage loan application; or
+
+(ii) offering or negotiating the terms of a residential mortgage loan.
+
+(11) "Commercial context" means that an individual who acts as a mortgage loan originator does so for the purpose of obtaining profit for an entity or individual for which the individual acts, including a sole proprietorship or other entity that includes only the individual, rather than exclusively for public, charitable, or family purposes.
+
+(12) (a) "Control" means the power, directly or indirectly, to direct the management or policies of an entity, whether through ownership of securities, by contract, or otherwise.
+
+(b) A person is presumed to control an entity if that person:
+
+(i) is a director, general partner, or executive officer or is an individual that occupies a similar position or performs a similar function;
+
+(ii) directly or indirectly has the right to vote 10% or more of a class of a voting security or has the power to sell or direct the sale of 10% or more of a class of voting securities;
+
+(iii) in the case of a limited liability company, is a managing member; or
+
+(iv) in the case of a partnership, has the right to receive upon dissolution or has contributed 10% or more of the capital.
+
+(13) "Department" means the department of administration provided for in 2-15-1001 , acting through its division of banking and financial institutions.
+
+(14) "Depository institution" has the meaning provided in section 3 of the Federal Deposit Insurance Act, 12 U.S.C. 1813(c), and includes any credit union.
+
+(15) "Designated manager" means a mortgage loan originator with at least 3 years of experience as a mortgage loan originator or registered mortgage loan originator who is designated by an entity as the individual responsible for the operation of a particular location that is under the designated manager's full management, supervision, and control.
+
+(16) "Dwelling" has the meaning provided in 15 U.S.C. 1602(w).
+
+(17) "Entity" means a business organization, including a sole proprietorship.
+
+(18) "Escrow account" means a depository account with a financial institution that provides deposit insurance and that is separate and distinct from any personal, business, or other account of the mortgage lender or mortgage servicer and is maintained solely for the holding and payment of escrow funds.
+
+(19) "Escrow funds" means funds entrusted to a mortgage lender or mortgage servicer by a borrower for payment of taxes, insurance, or other payments to be made in connection with the servicing of a loan.
+
+(20) "Expungement" means a court-ordered process that involves the destruction of documentation related to past arrests and convictions.
+
+(21) "Federal banking agency" means the board of governors of the federal reserve system, the comptroller of the currency, the national credit union administration, or the federal deposit insurance corporation.
+
+(22) "Housing finance agency" includes the Montana board of housing provided for in 2-15-1814 .
+
+(23) "Independent contractor" means an individual who performs duties other than at the direction of and subject to the supervision and instruction of another individual who is licensed and registered in accordance with this part or who is not required to be licensed in accordance with 32-9-104 (1)(b), (1)(d), or (1)(g).
+
+(24) "Independent contractor entity" means an entity that offers or provides clerical or support duties for another person.
+
+(25) "Individual" means a natural person.
+
+(26) "Licensee" means a person authorized pursuant to this part to engage in activities regulated by this part. The term does not include an individual who is a registered mortgage loan originator.
+
+(27) "Loan commitment" means a statement transmitted in writing or electronically by a mortgage lender setting forth the terms and conditions upon which the mortgage lender is willing to make a particular residential mortgage loan to a particular borrower.
+
+(28) (a) "Loan processor or underwriter" means an individual who, with respect to the origination of a residential mortgage loan, performs clerical or support duties as an employee at the direction of and subject to the supervision of a licensed mortgage loan originator or registered mortgage loan originator.
+
+(b) For the purposes of subsection (28)(a), "origination of a residential mortgage loan" means all activities related to a residential mortgage loan from the taking of a residential mortgage loan application through the completion of all required loan closing documents and funding of the residential mortgage loan.
+
+(29) "Mortgage" means a consensual interest in real property located in Montana, including improvements, securing a debt evidenced by a mortgage, trust indenture, deed of trust, or other lien on real property.
+
+(30) (a) "Mortgage broker" means an entity that obtains, attempts to obtain, or assists in obtaining a mortgage loan for a borrower from a mortgage lender in return for consideration or in anticipation of consideration or holds itself out as being able to assist a person in obtaining a mortgage loan.
+
+(b) For purposes of this subsection (30), attempting to obtain or assisting in obtaining a mortgage loan includes referring a borrower to a mortgage lender or mortgage broker, soliciting or offering to solicit a mortgage loan on behalf of a borrower, or negotiating or offering to negotiate the terms or conditions of a mortgage loan with a mortgage lender on behalf of a borrower.
+
+(31) "Mortgage lender" means an entity that closes a residential mortgage loan, advances funds, offers to advance funds, commits to advancing funds for a mortgage loan applicant, or holds itself out as being able to perform any of those functions.
+
+(32) (a) "Mortgage loan originator" means an individual who for compensation or gain or in the expectation of compensation or gain:
+
+(i) takes a residential mortgage loan application; or
+
+(ii) offers or negotiates terms of a residential mortgage loan.
+
+(b) The term includes an individual who represents to the public that the individual can or will perform the services described in subsection (32)(a).
+
+(c) The term does not include an individual:
+
+(i) engaged solely as a loan processor or underwriter, except as provided in 32-9-135 ; or
+
+(ii) involved solely in extensions of credit relating to timeshare plans, as that term is defined in 11 U.S.C. 101(53D).
+
+(33) "Mortgage servicer" means an entity that:
+
+(a) engages, for compensation or gain from another or on its own behalf, in the business of receiving any scheduled periodic payment from a borrower pursuant to the terms of a residential mortgage loan, residential mortgage servicing documents, or a residential mortgage servicing contract;
+
+(b) meets the definition of servicer in 12 U.S.C. 2605(i)(2) with respect to residential mortgage loans; or
+
+(c) holds out to the public that the entity is able to comply with subsection (33)(a) or (33)(b).
+
+(34) "Nationwide mortgage licensing system and registry" or "NMLS" means a licensing system developed and maintained by the conference of state bank supervisors and the American association of residential mortgage regulators for the registration and licensing of persons providing nondepository financial services.
+
+(35) "Nontraditional mortgage product" means any mortgage product other than a 30-year, fixed-rate mortgage.
+
+(36) "Person" means an individual, sole proprietorship, corporation, company, limited liability company, partnership, limited liability partnership, trust, or association.
+
+(37) "Real estate brokerage activities" means activities that involve offering or providing real estate brokerage services to the public, including:
+
+(a) acting as a real estate salesperson or real estate broker for a buyer, seller, lessor, or lessee of real property;
+
+(b) bringing together parties interested in the sale, purchase, lease, rental, or exchange of real property;
+
+(c) negotiating, on behalf of any party, any portion of a contract relating to the sale, purchase, lease, rental, or exchange of real property other than in connection with providing financing with respect to the transaction;
+
+(d) engaging in any activity for which a person is required to be licensed as a real estate salesperson or real estate broker under Montana law; or
+
+(e) offering to engage in any activity or act in any capacity described in subsections (37)(a) through (37)(d).
+
+(38) "Registered mortgage loan originator" means an individual who:
+
+(a) meets the definition of mortgage loan originator and is an employee of:
+
+(i) a depository institution;
+
+(ii) a subsidiary that is wholly owned and controlled by a depository institution and regulated by a federal banking agency; or
+
+(iii) an institution regulated by the farm credit administration; and
+
+(b) is registered with and maintains a unique identifier through the NMLS.
+
+(39) "Regularly engage" means that a person:
+
+(a) has engaged in the business of a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator on more than five residential mortgage loans in the previous calendar year or expects to engage in the business of a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator on more than five residential mortgage loans in the current calendar year; or
+
+(b) has served as the prospective source of financing or performed other phases of loan originations on more than five residential mortgage loans in the previous calendar year or expects to serve as the prospective source of financing or perform some other phases of loan origination on more than five residential mortgage loans in the current calendar year.
+
+(40) "Residential mortgage loan" means a loan primarily for personal, family, or household use secured by a mortgage, deed of trust, or other equivalent consensual security interest on a dwelling or on residential real estate located in Montana.
+
+(41) "Residential real estate" means any real property located in the state of Montana upon which is constructed a dwelling or upon which a dwelling is intended to be built within a 2-year period, subject to 24 CFR 3500.5(b)(4). The borrower's intent to construct a dwelling is presumed unless the borrower has submitted a written, signed statement to the contrary.
+
+(42) "Responsible individual" means a Montana-licensed mortgage loan originator with at least 1 1/2 years of experience as a mortgage loan originator or registered mortgage loan originator who is designated by an independent contractor entity as the individual responsible for the operation of a particular location that is under the responsible individual's full management, supervision, and control.
+
+(43) (a) "Service provider" means a person who performs activities relating to the business of mortgage origination, lending, or servicing on behalf of a licensee.
+
+(b) Activities relating to the business of mortgage origination, lending, or servicing include:
+
+(i) providing data processing services;
+
+(ii) performing activities in the support of residential mortgage origination, lending, or servicing; and
+
+(iii) providing internet-related services, including web services, processing electronic borrower payments, developing and maintaining mobile applications, system and software development and maintenance, and security monitoring.
+
+(c) Activities relating to the business of mortgage origination, lending, or servicing do not include providing an interactive computer service or a general audience internet or communications platform, except to the extent that the service or platform is specially designed or adapted for the business of mortgage origination, lending, or servicing.
+
+(d) Activities relating to the business of mortgage origination, lending, or servicing performed by a mortgage loan originator, lender, or servicer on its own behalf or as part of mortgage loan originating, lending, or servicing are considered mortgage loan originating, lending, or servicing.
+
+(44) "Ultimate equity owner" means an individual who, directly or indirectly, owns or controls an ownership interest in a corporation, a foreign corporation, an alien business organization, or any other form of business organization, regardless of whether the individual owns or controls an ownership interest, individually or in any combination, through one or more persons or one or more proxies, powers of attorney, nominees, corporations, associations, partnerships, trusts, joint-stock companies, or other entities or devices.
+
+(45) "Unique identifier" means a number or other identifier assigned by protocols established by the NMLS. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 3, Ch. 516, L. 2003; amd. Sec. 1, Ch. 136, L. 2005; amd. Sec. 1, Ch. 498, L. 2007; amd. Sec. 3, Ch. 321, L. 2009; amd. Sec. 21, Ch. 19, L. 2011; amd. Sec. 6, Ch. 317, L. 2011; amd. Sec. 19, Ch. 123, L. 2013; amd. Sec. 3, Ch. 125, L. 2013; amd. Sec. 2, Ch. 24, L. 2015; amd. Sec. 3, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-104 Exemptions -- proof of exemption
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Exemptions -- Proof Of Exemption
+
+32-9-104 . Exemptions -- proof of exemption. (1) The provisions of this part do not apply to:
+
+(a) an entity that is an agency of the federal, state, tribal, or local government;
+
+(b) an individual who is an employee of a federal, state, tribal, local government, or housing finance agency acting as a loan originator only pursuant to the individual's official duties as an employee of the federal, state, tribal, local government, or housing finance agency;
+
+(c) an entity described in 32-9-103 (38)(a)(i) through (38)(a)(iii);
+
+(d) a registered mortgage loan originator when acting for an entity described in 32-9-103 (38)(a)(i) through (38)(a)(iii);
+
+(e) an individual who performs only administrative or clerical tasks at the direction of and subject to the supervision and instruction of an individual who:
+
+(i) is a licensed and registered mortgage loan originator pursuant to this part; or
+
+(ii) is not required to be licensed in accordance with subsection (1)(b), (1)(d), or (1)(g);
+
+(f) an entity that is a bona fide not-for-profit entity;
+
+(g) an employee of a bona fide not-for-profit entity who acts as a loan originator only with respect to work duties for the bona fide not-for-profit entity and who acts as a loan originator only with respect to residential mortgage loans with terms that are favorable to the borrower;
+
+(h) a person that performs only real estate brokerage activities and is licensed or registered pursuant to 37-51-301 unless the person is compensated by a mortgage broker, a mortgage lender, or a mortgage loan originator or an agent of the mortgage broker, mortgage lender, or mortgage loan originator;
+
+(i) a person regulated by the commissioner of insurance if that person's principal business is that of preparing abstracts or making searches of titles that are used as a basis for the issuance of any title insurance policy by a company doing business under the laws of this state relating to insurance companies;
+
+(j) a Montana-licensed attorney performing activities that fall within the definition of a mortgage loan originator if the activities are:
+
+(i) considered by the Montana supreme court to be part of the authorized practice of law within this state;
+
+(ii) carried out within an attorney-client relationship; and
+
+(iii) accomplished by the attorney in compliance with all applicable laws, rules, and standards; or
+
+(k) an individual who is an employee of a retailer of manufactured or modular homes if the employee is performing only administrative or clerical tasks in connection with the sale or lease of a manufactured or modular home and if the individual receives no compensation or other gain from a mortgage lender or a mortgage broker for the performance of the administrative or clerical tasks.
+
+(2) (a) To qualify for an exemption under subsection (1)(f), an entity shall certify, on a form prescribed by the department, that it is a bona fide not-for-profit entity and shall provide additional documentation as required by the department by rule. To maintain this exemption, the entity shall file the prescribed certification and accompanying documentation by December 31 of each year.
+
+(b) In determining whether an entity is a bona fide not-for-profit entity, the department may rely on its receipt and review of:
+
+(i) reports filed with federal, state, tribal, local government, or housing finance agencies and authorities; or
+
+(ii) reports and attestations prescribed by the department.
+
+(3) The burden of proving an exemption under this section is on the person claiming the exemption. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 4, Ch. 516, L. 2003; amd. Sec. 2, Ch. 301, L. 2005; amd. Sec. 4, Ch. 321, L. 2009; amd. Sec. 7, Ch. 317, L. 2011; amd. Sec. 20, Ch. 123, L. 2013; amd. Sec. 4, Ch. 125, L. 2013; amd. Sec. 3, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-105 Nationwide mortgage licensing system for mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Nationwide Mortgage Licensing System For Mortgage Brokers, Mortgage Lenders, Mortgage Servicers, And Mortgage Loan Originators
+
+32-9-105 . Nationwide mortgage licensing system for mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators. (1) The department may participate in the NMLS and shall require mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators to apply for state licensure on applications approved by the NMLS.
+
+(2) The department may establish requirements through rulemaking as necessary to comply with the NMLS, including requirements:
+
+(a) for payment of nonrefundable fees to apply for, maintain, and renew licenses through the NMLS;
+
+(b) for renewal or reporting dates; and
+
+(c) pertaining to any other activity necessary for participation in the NMLS.
+
+(3) The department's portion of the licensing fees collected by the NMLS under this section must be deposited in the department's account in the state special revenue fund to be used for administering this part. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 6, Ch. 321, L. 2009; amd. Sec. 9, Ch. 317, L. 2011; amd. Sec. 5, Ch. 125, L. 2013; amd. Sec. 4, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-106 Simultaneous licensure
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Simultaneous Licensure
+
+32-9-106 . Simultaneous licensure. An entity may be simultaneously licensed as a mortgage lender, a mortgage servicer, and a mortgage broker if the entity meets all requirements for licensure for each license type. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 7, Ch. 321, L. 2009; amd. Sec. 10, Ch. 317, L. 2011.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-107 Prelicensing education requirements for mortgage loan originators
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Prelicensing Education Requirements For Mortgage Loan Originators
+
+32-9-107 . Prelicensing education requirements for mortgage loan originators. (1) An individual seeking a mortgage loan originator's license shall complete at least 20 hours of approved education courses, which must include at least:
+
+(a) 3 hours of training on federal law and regulations;
+
+(b) 3 hours of training in ethics, including instruction on fraud, consumer protection, and fair lending issues; and
+
+(c) 2 hours of training related to lending standards for the nontraditional mortgage product marketplace.
+
+(2) In addition to the training required in subsections (1)(a), (1)(b), and (1)(c), the department may require by rule that applicants complete additional hours of training that are specific to Montana residential mortgage statutes and rules.
+
+(3) The prelicensing education courses that comply with the requirements of subsection (1) and that are approved by the NMLS for any other state must be accepted with respect to the completion of prelicensing education requirements in Montana. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 8, Ch. 321, L. 2009; amd. Sec. 11, Ch. 317, L. 2011; amd. Sec. 6, Ch. 125, L. 2013; amd. Sec. 5, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-108 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-108 . Repealed. Sec. 34, Ch. 321, L. 2009.
+
+History: En. Sec. 5, Ch. 516, L. 2003; amd. Sec. 2, Ch. 498, L. 2007.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-109 Experience requirements
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Experience Requirements
+
+32-9-109 . Experience requirements. (1) An individual may not act as a designated manager without a minimum of 3 years of experience working as a mortgage loan originator or in a related field.
+
+(2) An individual may not act as a responsible individual without a minimum of 1 1/2 years of experience working as a mortgage loan originator or in a related field.
+
+(3) The department shall by rule establish what constitutes work in a related field. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 6, Ch. 516, L. 2003; amd. Sec. 3, Ch. 301, L. 2005; amd. Sec. 3, Ch. 498, L. 2007; amd. Sec. 9, Ch. 321, L. 2009; amd. Sec. 7, Ch. 125, L. 2013; amd. Sec. 6, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-110 Examination requirements for mortgage loan originators
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Examination Requirements For Mortgage Loan Originators
+
+32-9-110 . Examination requirements for mortgage loan originators. (1) An individual seeking a mortgage loan originator's license shall submit to an examination.
+
+(2) In order to meet the examination requirement referred to in subsection (1), an individual shall pass, in accordance with the standards established under this section, a qualified written exam developed by the NMLS that is administered by an approved test provider.
+
+(3) A written examination may not be treated as a qualified written examination for purposes of this section unless the exam adequately measures the applicant's knowledge and comprehension in appropriate subject areas, including but not limited to:
+
+(a) ethics;
+
+(b) federal and state laws and regulations pertaining to mortgage origination; and
+
+(c) federal and state laws and regulations pertaining to fraud, consumer protection, the nontraditional mortgage product marketplace, and fair lending issues.
+
+(4) An individual may not be considered to have passed a qualified examination unless the individual achieves an exam score of at least 75%.
+
+(5) An individual may retake a test three consecutive times with each consecutive test being taken at least 30 days after the previous testing date.
+
+(6) An individual who fails three consecutive tests may not take the test for at least 6 months from the date of failing the third test.
+
+(7) A licensed mortgage loan originator who fails to maintain a valid license for a period of 5 years shall retake the test. The 5-year period may not take into account any time during which the person is a registered mortgage loan originator. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 7, Ch. 516, L. 2003; amd. Sec. 4, Ch. 498, L. 2007; amd. Sec. 10, Ch. 321, L. 2009; amd. Sec. 8, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-111 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-111 . Repealed. Sec. 18, Ch. 498, L. 2007.
+
+History: En. Sec. 8, Ch. 516, L. 2003.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-112 Application for mortgage broker, mortgage lender, mortgage servicer, and mortgage loan originator license -- renewals
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Application For Mortgage Broker, Mortgage Lender, Mortgage Servicer, And Mortgage Loan Originator License -- Renewals
+
+32-9-112 . Application for mortgage broker, mortgage lender, mortgage servicer, and mortgage loan originator license -- renewals. (1) An applicant under this part shall apply for a state license or renewal of a license on the forms prescribed by the NMLS. The department shall use the NMLS forms and policies for all licensing actions.
+
+(2) The department may establish relationships or contracts with the NMLS or other entities designated by the NMLS to collect and maintain records and process transaction fees or other fees related to licensees or other persons subject to this part.
+
+(3) An applicant for a license or license renewal shall furnish information to the NMLS concerning the applicant's identity, including but not limited to:
+
+(a) fingerprints for submission to the federal bureau of investigation and any governmental agency or entity authorized to receive information for a state, national, and international criminal history background check; and
+
+(b) personal history and experience in a form prescribed by the NMLS, including submission of authorization for the NMLS and the department to obtain:
+
+(i) an independent credit report from a consumer reporting agency described in section 603(p) of the Fair Credit Reporting Act, 15 U.S.C. 1681a(p); and
+
+(ii) information related to administrative, civil, or criminal findings by a governmental jurisdiction.
+
+(4) For the purposes of this section and to reduce the points of contact that the federal bureau of investigation may have to maintain for purposes of subsection (3), the department may use the NMLS as a channeling agent for requesting information from and distributing information to the United States department of justice or other governmental agencies.
+
+(5) For the purposes of this section and to reduce the points of contact that the department may have to maintain for purposes of subsection (3), the department may use the NMLS as a channeling agent for requesting and distributing information to and from any source directed by the department. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 11, Ch. 321, L. 2009; amd. Sec. 12, Ch. 317, L. 2011; amd. Sec. 9, Ch. 125, L. 2013; amd. Sec. 7, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-113 Control persons -- application for license -- renewal
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Control Persons -- Application For License -- Renewal
+
+32-9-113 . Control persons -- application for license -- renewal. For the department to consider an entity for a state license or license renewal, each person with control, as defined in 32-9-103 , of the entity is required to independently meet the requirements established in 32-9-120 (1)(a) through (1)(c) and (1)(g). (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 12, Ch. 321, L. 2009; amd. Sec. 13, Ch. 317, L. 2011; amd. Sec. 8, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-114 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-114 . Repealed. Sec. 38, Ch. 317, L. 2011.
+
+History: En. Sec. 14, Ch. 321, L. 2009.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-115 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-115 . Repealed. Sec. 34, Ch. 321, L. 2009.
+
+History: En. Sec. 9, Ch. 516, L. 2003; amd. Sec. 2, Ch. 136, L. 2005; amd. Sec. 5, Ch. 498, L. 2007.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-116 Employment of mortgage loan originator
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Employment Of Mortgage Loan Originator
+
+32-9-116 . Employment of mortgage loan originator. (1) A mortgage loan originator may transact business for only one employing mortgage broker or one employing mortgage lender licensed in accordance with the provisions of this part.
+
+(2) If the employment of a mortgage loan originator is terminated, the sponsoring mortgage broker or mortgage lender shall remove sponsorship of the mortgage loan originator on the NMLS within 5 business days of the termination. The mortgage loan originator's license must be placed in "Approved-Inactive" status until the license is sponsored by a mortgage broker or mortgage lender. If at the end of the next renewal period the license is not sponsored by a mortgage broker or mortgage lender, it must be automatically placed in "Terminated-Expired" status for failure to renew. The removal of sponsorship of the license of any mortgage loan originator extinguishes the right of the mortgage loan originator to engage in any residential mortgage loan origination activity until NMLS procedures have been followed to sponsor the license. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 10, Ch. 516, L. 2003; amd. Sec. 13, Ch. 321, L. 2009; amd. Sec. 14, Ch. 317, L. 2011; amd. Sec. 10, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-117 Fees -- disposition of fees -- rulemaking
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Fees -- Disposition Of Fees -- Rulemaking
+
+32-9-117 . Fees -- disposition of fees -- rulemaking. (1) (a) Application fees are:
+
+(i) mortgage broker, $500;
+
+(ii) mortgage broker branch, $250;
+
+(iii) mortgage lender or mortgage servicer, $750;
+
+(iv) mortgage lender branch or mortgage servicer branch, $250; and
+
+(v) mortgage loan originator, $400.
+
+(b) A mortgage broker entity owned by a Montana-licensed mortgage loan originator shall pay a license application fee of $100.
+
+(2) All application fees must be paid through the NMLS and are not refundable.
+
+(3) The department shall by rule establish the fees for renewal applications and reinstatement of expired licenses. The fees set by the department must be commensurate with the costs of the program.
+
+(4) The department's portion of the fees collected under this section must be deposited in the department's state special revenue fund to be used by the department in administering the provisions of this part. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 11, Ch. 516, L. 2003; amd. Sec. 1, Ch. 368, L. 2005; amd. Sec. 6, Ch. 498, L. 2007; amd. Sec. 15, Ch. 321, L. 2009; amd. Sec. 15, Ch. 317, L. 2011; amd. Sec. 11, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-118 Continuing education requirements for mortgage loan originators
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Continuing Education Requirements For Mortgage Loan Originators
+
+32-9-118 . Continuing education requirements for mortgage loan originators. (1) All mortgage loan originators shall complete and submit to the NMLS evidence of at least 8 hours of continuing education every year at the time they submit their license renewal applications. The 8 hours of continuing education must be obtained in approved education courses.
+
+(2) The 8 hours of education must include at least:
+
+(a) 3 hours of training on federal laws and regulations;
+
+(b) 2 hours of training in ethics, including instruction on fraud prevention, consumer protection, and fair lending issues; and
+
+(c) 2 hours of training related to lending standards for the nontraditional mortgage product marketplace.
+
+(3) A person who has successfully completed the education requirements that comply with the requirements of subsections (1) and (2) and that are approved by the NMLS for any other state must be given credit toward completion of continuing education requirements in Montana.
+
+(4) Except as provided in subsection (6), a licensed mortgage loan originator may receive credit for a continuing education course only in the year in which the course is taken and may not take the same approved course in the same or successive years to meet the annual requirements for continuing education.
+
+(5) A licensed mortgage loan originator who is an approved instructor of an approved continuing education course may receive credit for the licensed mortgage loan originator's own annual continuing education requirement at the rate of 2 hours credit for every 1 hour taught.
+
+(6) A licensed mortgage loan originator who subsequently becomes unlicensed shall complete the continuing education requirements for the last year in which the license was held prior to issuance of a new or renewed license. The continuing education requirements of this subsection are not subject to the provision of subsection (4) that credit may be given only in the year a course is taken. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 12, Ch. 516, L. 2003; amd. Sec. 18, Ch. 321, L. 2009; amd. Sec. 16, Ch. 317, L. 2011; amd. Sec. 14, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-119 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-119 . Repealed. Sec. 34, Ch. 321, L. 2009.
+
+History: En. Sec. 10, Ch. 498, L. 2007.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-120 Denial of mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator license application or license renewal
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Denial Of Mortgage Broker, Mortgage Lender, Mortgage Servicer, Or Mortgage Loan Originator License Application Or License Renewal
+
+32-9-120 . Denial of mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator license application or license renewal. (1) The department may not issue or renew any mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator license if any of the following facts are found during the application procedure:
+
+(a) the applicant has ever had a mortgage loan originator license or an equivalent license revoked in any governmental jurisdiction. A subsequent formal vacation of a revocation means that the revocation may not be considered a revocation. The department may by order vacate a revocation of a license and enter an appropriate order.
+
+(b) the applicant has been convicted of or pled guilty or nolo contendere to a felony in a domestic, foreign, or military court during the 7-year period preceding the date of the application for licensing or renewal or at any time preceding the date of application if the felony involved an act of fraud, dishonesty, a breach of trust, or money laundering. The pardon or expungement of a conviction is not a conviction for the purposes of this subsection (1)(b). When determining the eligibility of the applicant for licensure under subsection (1)(c) or this subsection (1)(b), the department may consider the underlying crime, facts, or circumstances of a pardoned or expunged felony conviction.
+
+(c) the applicant has failed to demonstrate financial responsibility, character, and general fitness to command the confidence of the community and to warrant a determination that the mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator will operate honestly, fairly, and efficiently within the purposes of this section;
+
+(d) the applicant has not provided and maintained the surety bond as required pursuant to 32-9-123 ;
+
+(e) the applicant has not completed the prelicensing education requirement described in 32-9-107 ;
+
+(f) the applicant has not passed a written test that meets the test requirements described in 32-9-110 ;
+
+(g) the applicant made a material misstatement of fact or material omission of fact in the application;
+
+(h) the applicant has failed to meet the mortgage servicer capital requirements provided in 32-9-171 ;
+
+(i) the applicant has failed to meet the minimum mortgage lender net worth requirements provided in 32-9-172 ; or
+
+(j) the applicant has been found to have violated:
+
+(i) any rule of conduct for persons taking the mortgage loan originator national or state test under the federal Secure and Fair Enforcement for Mortgage Licensing Act; or
+
+(ii) the nationwide multistate licensing system industry terms of use as they pertain to enrolling, scheduling, or taking the mortgage loan originator national or state test under the Secure and Fair Enforcement for Mortgage Licensing Act.
+
+(2) The department may consider an application abandoned if an applicant fails to provide or respond to a request for additional information within the time period specified by the department by rule.
+
+(3) For purposes of subsection (1)(b), a pardoned or expunged felony conviction does not necessitate denial of the license application. The department may consider the underlying crime, facts, or circumstances of a pardoned or expunged felony conviction when determining the eligibility of an applicant for licensure under subsection (1)(b) or (1)(c). Whether a particular crime is classified as a felony must be determined by the law of the jurisdiction in which an individual is convicted. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 17, Ch. 321, L. 2009; amd. Sec. 17, Ch. 317, L. 2011; amd. Sec. 15, Ch. 125, L. 2013; amd. Sec. 4, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-121 Records maintenance
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Records Maintenance
+
+32-9-121 . Records maintenance. (1) Licensees shall maintain books, accounts, records, and copies of residential mortgage loan files and escrow account records that are necessary to enable the department to determine whether a licensee is in compliance with the applicable laws and rules. The materials must be maintained in accordance with generally accepted accounting principles and good business practices. Whenever a licensee's usual business location is outside of this state the licensee shall, at its election, either maintain its books and records at a location in this state or reimburse the department for expenses incurred, including but not limited to staff time, transportation, food, and lodging expenses, relating to an examination or investigation under this part.
+
+(2) A mortgage broker, mortgage lender, or mortgage servicer shall maintain a residential mortgage file for a minimum of 5 years from the date of the last activity pertaining to the file. A mortgage broker, mortgage lender, or mortgage servicer shall maintain trust account or escrow account records for a minimum of 5 years.
+
+(3) An entity that ceases operation as a licensee under the provisions of this part shall:
+
+(a) 30 days prior to the discontinuance of business, notify the department of the physical location where required records will be preserved; and
+
+(b) designate a custodian of records and notify the department of the name, physical address, electronic mail address, and telephone number of the custodian of records. The custodian of records shall preserve records required under this part and allow the department access for examination and investigation purposes upon request of the department.
+
+(4) The department shall adopt rules to control the maintenance, storage, transfer, and destruction of records after a licensee ceases operation. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 13, Ch. 516, L. 2003; amd. Sec. 3, Ch. 136, L. 2005; amd. Sec. 7, Ch. 498, L. 2007; amd. Sec. 19, Ch. 321, L. 2009; amd. Sec. 18, Ch. 317, L. 2011; amd. Sec. 16, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-122 Designated manager and branch office license requirements
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Designated Manager And Branch Office License Requirements
+
+32-9-122 . Designated manager and branch office license requirements. (1) A mortgage broker, mortgage lender, or mortgage servicer shall apply for a license for a main office and for every branch office through the NMLS and maintain a unique identifier. All locations must be within the United States or a territory, including Puerto Rico and the U.S. Virgin Islands.
+
+(2) A mortgage broker or mortgage lender shall designate to the NMLS for each office that originates a residential mortgage loan an individual who is licensed as a mortgage loan originator as the designated manager of the main office and each branch office that originates a residential mortgage loan. A designated manager may be responsible for more than one location. The designated manager is responsible for the mortgage origination activity conducted at each office to which the designated manager is assigned in the NMLS.
+
+(3) A designated manager must have 3 years of experience as either a mortgage loan originator or a registered mortgage loan originator.
+
+(4) A designated manager is responsible for the operation of the business at each location under the designated manager's full charge, supervision, and control.
+
+(5) A mortgage broker or mortgage lender is responsible for the conduct of its employees, including for violations of federal or state laws, rules, or regulations.
+
+(6) A designated manager is responsible for conduct that violates federal or state laws, rules, or regulations by the designated manager and each employee of the mortgage broker or mortgage lender at each location that the designated manager manages.
+
+(7) If the designated manager ceases to act in that capacity, within 15 days the mortgage broker or mortgage lender shall designate another individual licensed as a mortgage loan originator as designated manager and shall submit information to the NMLS establishing that the subsequent designated manager is in compliance with the provisions of this part.
+
+(8) If the employment of a designated manager is terminated, the mortgage broker or mortgage lender shall remove the sponsorship of the designated manager on the NMLS within 5 business days of the termination.
+
+(9) A mortgage servicer is responsible for the acts and omissions of its employees, agents, and independent contractors acting in the course and scope of their employment, agency, or contract. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 14, Ch. 516, L. 2003; amd. Sec. 2, Ch. 368, L. 2005; amd. Sec. 8, Ch. 498, L. 2007; amd. Sec. 20, Ch. 321, L. 2009; amd. Sec. 19, Ch. 317, L. 2011; amd. Sec. 17, Ch. 125, L. 2013; amd. Sec. 9, Ch. 24, L. 2015; amd. Sec. 5, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-123 Surety bond requirement -- notice of legal action
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Surety Bond Requirement -- Notice Of Legal Action
+
+32-9-123 . Surety bond requirement -- notice of legal action. (1) (a) A mortgage loan originator must be covered by a surety bond in accordance with this section. If a mortgage loan originator is an employee of a licensed mortgage lender or mortgage broker, the surety bond of the licensed mortgage lender or mortgage broker may be used in lieu of a mortgage loan originator's surety bond.
+
+(b) The bond must run to the state of Montana as obligee and must run first to the benefit of the borrower and then to the benefit of the state and any person who suffers loss by reason of the obligor's or its loan originator's violation of any provision of this part or rules adopted under this part. The department shall use the proceeds of the surety bonds to reimburse borrowers, the department, or bona fide third parties who successfully demonstrate a financial loss because of an act of a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator that violates any provision of this part.
+
+(2) (a) An entity licensed as a mortgage broker, mortgage lender, and mortgage servicer is required to maintain one surety bond for each entity license.
+
+(b) The amount of the required surety bond must be calculated by combining the annual loan production amounts for all persons originating residential mortgage loans and for all business locations of the mortgage broker or mortgage lender and must be in the following amount:
+
+(i) $25,000 for a combined annual loan production that does not exceed $50 million a year;
+
+(ii) $50,000 for annual loan production of more than $50 million but not exceeding $100 million a year; or
+
+(iii) $100,000 for annual loan production of more than $100 million a year.
+
+(c) The amount of the required surety bond for a mortgage servicer must be calculated on the mortgage servicer's total unpaid principal balance of residential mortgage loans as of December 31. The amount of the surety bond must be in the following amount:
+
+(i) $75,000 for an unpaid principal balance that does not exceed $25 million a year;
+
+(ii) $150,000 for an unpaid principal balance of more than $25 million but not exceeding $100 million a year;
+
+(iii) $250,000 for an unpaid principal balance of more than $100 million but not exceeding $500 million a year; or
+
+(iv) $350,000 for an unpaid principal balance of more than $500 million a year.
+
+(3) A mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator shall give notice to the department through the NMLS within 15 days of the mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator obtaining knowledge of the initiation of an investigation or the entry of a judgment in a criminal or civil action. The notice must be given if the investigation or the legal action is in any state and involves a mortgage broker, a mortgage lender, a mortgage servicer, a mortgage loan originator, or anyone having an ownership interest in a mortgage broker entity, mortgage lender entity, or mortgage servicer entity. In the case of a legal action, the notice must include a copy of the criminal or civil judgment.
+
+(4) (a) An obligor shall give written notice to the department through the NMLS of any action that may be brought against it by any creditor or borrower when the action:
+
+(i) is brought under this part;
+
+(ii) involves a claim against the bond filed with the department for the purposes of compliance with this section; or
+
+(iii) involves a claim for damages in excess of $20,000 for a mortgage broker or mortgage loan originator or $200,000 for a mortgage lender or mortgage servicer.
+
+(b) An obligor shall give written notice to the department through the NMLS of any judgment that may be entered against it by any creditor or any borrower or prospective borrower.
+
+(c) The written notice must provide details sufficient to identify the action or judgment and must be submitted within 30 days after the commencement of any action or within 30 days after the entry of any judgment.
+
+(5) A corporate surety shall, within 10 days after it pays any claim or judgment to any claimant, give written notice to the department of the payment with details sufficient to identify the claimant and the claim or judgment paid. Whenever the principal sum of a required bond is reduced by one or more recoveries or payments on the bond, the obligor shall furnish a new or additional bond so that the total or aggregate principal sum of the bond or bonds equals the sum required under this section or the obligor shall furnish an endorsement duly executed by the corporate surety reinstating the bond to the required principal sum.
+
+(6) A bond filed with the department or with the NMLS for the purpose of compliance with this section may not be canceled by the obligor or the corporate surety except upon written notice to the department through the NMLS. The cancellation may not take effect until 30 days after receipt by the department of the notice. The cancellation is effective only with respect to any occurrence after the effective date of the cancellation. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 15, Ch. 516, L. 2003; amd. Sec. 9, Ch. 498, L. 2007; amd. Sec. 22, Ch. 321, L. 2009; amd. Sec. 20, Ch. 317, L. 2011; amd. Sec. 18, Ch. 125, L. 2013; amd. Sec. 10, Ch. 24, L. 2015; amd. Sec. 6, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-124 Prohibitions -- required disclosure
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Prohibitions -- Required Disclosure
+
+32-9-124 . Prohibitions -- required disclosure. (1) A mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator may not do any of the following:
+
+(a) retain original documents owned by the borrower and submitted in connection with the loan application;
+
+(b) directly or indirectly employ any scheme to defraud or mislead a borrower, a mortgage broker, a mortgage lender, a mortgage servicer, or any other person;
+
+(c) make any misrepresentation or deceptive statement in connection with a residential mortgage loan, including but not limited to interest rates, points, costs at closing, or other financing terms or conditions;
+
+(d) fail to pay a bona fide third party within 30 days after recording of the loan closing documents or within 90 days after completion of the bona fide third-party service, whichever is earlier, unless otherwise agreed by the parties;
+
+(e) accept any fees or compensation in excess of those allowed by state or federal law;
+
+(f) sign a borrower's application or related documents on behalf of or in lieu of another mortgage broker, mortgage lender, or mortgage loan originator;
+
+(g) assist or aid and abet any person in the conduct of business under this part without a valid license as required under this part;
+
+(h) conduct any business covered by the provisions of the Secure and Fair Enforcement for Mortgage Licensing Act, Title V of the Housing and Economic Recovery Act of 2008, Public Law 110-289, without holding a valid license as required under this part;
+
+(i) fail to comply with this part or rules promulgated under this part or fail to comply with any other state or federal laws, including the rules and regulations adopted pursuant to those laws, applicable to any business authorized by or conducted under this part;
+
+(j) fail to account for or deliver to any person any funds, documents, or other thing of value obtained in connection with a mortgage loan that the mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator is not entitled to retain under the circumstances;
+
+(k) refuse to permit an investigation or examination of the mortgage broker's, mortgage lender's, mortgage servicer's, or mortgage loan originator's books and records or refuse to comply with a department subpoena or subpoena duces tecum;
+
+(l) knowingly withhold, abstract, remove, mutilate, destroy, alter, or keep secret any books, records, computer records, or other information from the department; or
+
+(m) negligently make any false statement or knowingly and willfully make any omission of material fact in connection with any information or reports filed with a government agency or the NMLS or in connection with any investigation conducted by the department or another governmental agency.
+
+(2) Within 3 business days of taking an application, the mortgage loan originator working for a mortgage broker, in addition to other disclosures required by this part and other state and federal laws, shall provide to the borrower a written disclosure as prescribed by the department by rule.
+
+(3) A mortgage broker or mortgage lender may not accept any fees or compensation that were not disclosed as required by state or federal law.
+
+(4) A mortgage broker or mortgage lender may not charge or receive, directly or indirectly, fees for assisting a borrower in obtaining a mortgage until all of the services that the mortgage broker or mortgage lender has agreed to perform for the borrower are completed.
+
+(5) A mortgage broker or mortgage lender may not charge or receive an amount in excess of the amount allowed by federal law. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 16, Ch. 516, L. 2003; amd. Sec. 11, Ch. 498, L. 2007; amd. Sec. 25, Ch. 321, L. 2009; amd. Sec. 23, Ch. 317, L. 2011; amd. Sec. 20, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-125 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-125 . Repealed. Sec. 33, Ch. 125, L. 2013.
+
+History: En. Sec. 17, Ch. 516, L. 2003; amd. Sec. 12, Ch. 498, L. 2007; amd. Sec. 26, Ch. 321, L. 2009; amd. Sec. 26, Ch. 317, L. 2011.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-126 Revocation, suspension, conditioning, and reinstatement of licenses
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Revocation, Suspension, Conditioning, And Reinstatement Of Licenses
+
+32-9-126 . Revocation, suspension, conditioning, and reinstatement of licenses. (1) The department, upon giving a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator licensee 14 days' written notice, which includes a statement of the grounds for the proposed suspension, conditioning, or revocation, and informing the licensee that the licensee has the right to be heard at an administrative hearing if requested by the licensee, may suspend, condition, or revoke a license if it finds that the licensee has violated any provision of this part or any rule adopted under this part.
+
+(2) The license of a licensee that refuses to make documents and records relating to the operation of the licensee available upon request by the department must be summarily suspended.
+
+(3) A revocation, suspension, or surrender of a license does not relieve the licensee from civil or criminal liability for acts committed prior to the revocation, suspension, or surrender of the license.
+
+(4) The department may reinstate any suspended license if the suspended licensee has complied with all the reinstatement conditions set forth at the time the license was suspended and if the licensee is otherwise qualified to have the license reinstated.
+
+(5) The department may by order vacate a revocation of a license and enter an appropriate order.
+
+(6) The department may refuse to accept a licensee's offer to surrender a license under the following circumstances:
+
+(a) a final order has been issued in an enforcement action and the licensee has not fully complied with the order regardless of whether compliance is yet due;
+
+(b) the licensee has violated or is under investigation for a suspected violation of this part or any rule adopted under this part;
+
+(c) there is an enforcement action or complaint pending against the licensee; or
+
+(d) the licensee has not made arrangements satisfactory to the department regarding loans in process at the time of the offer of surrender.
+
+(7) A revocation, suspension, or surrender of a license does not impair or affect the obligation of a preexisting lawful contract between the licensee and any person, including a borrower.
+
+(8) In the event of a revoked, suspended, or surrendered mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator license, fees may not be refunded by the department. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 18, Ch. 516, L. 2003; amd. Sec. 15, Ch. 498, L. 2007; amd. Sec. 27, Ch. 321, L. 2009; amd. Sec. 27, Ch. 317, L. 2011; amd. Sec. 21, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-127 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-127 . Repealed. Sec. 38, Ch. 317, L. 2011.
+
+History: En. Sec. 16, Ch. 321, L. 2009.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-128 Registration and registered agent of foreign entities -- service of process -- venue
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Registration And Registered Agent Of Foreign Entities -- Service Of Process -- Venue
+
+32-9-128 . Registration and registered agent of foreign entities -- service of process -- venue. (1) A foreign mortgage broker, mortgage lender, or mortgage servicer shall register to do business in this state as a foreign corporation, limited liability company, limited liability partnership, or limited partnership with the secretary of state.
+
+(2) A foreign mortgage broker, mortgage lender, or mortgage servicer shall provide the name and address of its registered agent for service of process to the department in order to be licensed in this state and shall notify the department in writing within 5 days of a change in the licensee's registered agent's name or address.
+
+(3) For purposes of this part, the department is considered to have complied with the requirements of law concerning service of process upon sending by common courier with tracking capability any notice required or permitted to a licensee under this part, postage prepaid and addressed to the last-known address of the licensee's registered agent for service of process on file with the department, the last-known address of the licensee on file with the department for an in-state licensee, or in the case of an unlicensed person, the last-known address of the person.
+
+(4) In a judicial action, suit, or proceeding arising under this part or any administrative rule adopted pursuant to this part between the department and a licensee who does not maintain a physical office in this state, venue must be exclusively in Lewis and Clark County. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 21, Ch. 321, L. 2009; amd. Sec. 28, Ch. 317, L. 2011; amd. Sec. 7, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-129 Loan processors and underwriters
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Loan Processors And Underwriters
+
+32-9-129 . Loan processors and underwriters. A person engaging in loan processor or underwriter activities may not represent to the public, through advertising or other means of communication, that the person can or will perform any of the activities of a mortgage loan originator. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 5, Ch. 321, L. 2009; amd. Sec. 29, Ch. 317, L. 2011; amd. Sec. 22, Ch. 125, L. 2013; amd. Sec. 11, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-130 Department authority -- rulemaking
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Department Authority -- Rulemaking
+
+32-9-130 . Department authority -- rulemaking. (1) The department shall adopt rules necessary to carry out the intent and purposes of this part. The rules adopted are binding on all licensees and enforceable as provided under this part.
+
+(2) The rules must address:
+
+(a) revocation or suspension of licenses for cause;
+
+(b) investigation of applicants, licensees, and unlicensed persons alleged to have violated a provision of this part and handling of complaints made by any person in connection with any business transacted by a licensee;
+
+(c) (i) ensuring that all persons are informed of their right to contest a decision by the department under the Montana Administrative Procedure Act; and
+
+(ii) holding contested case hearings pursuant to the Montana Administrative Procedure Act and issuing cease and desist orders, orders of restitution, and orders for the recovery of administrative costs; and
+
+(d) establishing fees for license renewals.
+
+(3) The department may adopt rules:
+
+(a) regarding the mortgage servicer capital requirements provided in 32-9-171 ; and
+
+(b) defining supervisory requirements for designated managers.
+
+(4) The department may seek a writ or order restraining or enjoining, temporarily or permanently, any act or practice violating any provision of this part.
+
+(5) (a) For the purposes of investigating violations or complaints arising under this part or for the purposes of examination, the department may review, investigate, or examine any licensee, service provider, or person subject to this part as often as necessary in order to carry out the purposes of this part.
+
+(b) The commissioner of banking and financial institutions may direct, subpoena, or order the attendance of and may examine under oath any person whose testimony may be required about the subject matter of any examination or investigation and may direct, subpoena, or order the person to produce books, accounts, records, files, and any other documents the commissioner of banking and financial institutions considers relevant to the inquiry.
+
+(6) Each licensee, service provider, or person subject to this part shall make available to the department upon request the documents and records relating to the operations of the licensee or person. The department may access the documents and records and may interview the officers, principals, mortgage loan originators, employees, independent contractors, service providers, agents, or customers of the licensee or person concerning the business of the licensee or person or any other person having knowledge that the department considers relevant.
+
+(7) (a) The department may conduct investigations and examinations for the purposes of initial licensing, license renewal, license suspension, license conditioning, license revocation, or license termination or to determine compliance with this part.
+
+(b) The department has the authority to access, receive, and use any books, accounts, records, files, documents, information, or evidence, including but not limited to:
+
+(i) criminal, civil, and administrative history information, including confidential criminal justice information as defined in 44-5-103 ;
+
+(ii) personal history and experience information, including independent credit reports obtained from a consumer reporting agency described in section 603(p) of the Fair Credit Reporting Act, 15 U.S.C. 1681, et seq.; and
+
+(iii) any other documents, information, or evidence the department considers relevant to an inquiry or investigation regardless of the location, possession, control, or custody of the documents, information, or evidence.
+
+(8) (a) The total cost for any examination or investigation must be in accordance with fees determined by the department by rule pursuant to this section and may include expenses for necessary travel outside the state for the purposes of conducting the examination or investigation. The fees set by the department must be commensurate with the cost of the examination or investigation. All fees collected under this section must be deposited in the department's account in the state special revenue fund to be used by the department to cover the department's cost of conducting examinations and investigations.
+
+(b) The cost of an examination or investigation must be paid by the licensee, service provider, or person within 30 days after the date of the invoice. Failure to pay the cost of an examination or investigation when due must result in the suspension or revocation of a licensee's license.
+
+(9) (a) The department may:
+
+(i) exchange information with federal and state regulatory agencies, the attorney general, the attorney general's consumer protection office, and the legislative auditor;
+
+(ii) exchange information other than confidential information with the mortgage asset research institute, inc., and other similar organizations; and
+
+(iii) refer any matter to the appropriate law enforcement agency for prosecution of a violation of this part.
+
+(b) To carry out the purposes of this section, the department may:
+
+(i) enter into agreements or relationships with other government officials or regulatory associations to improve efficiencies and reduce the regulatory burden by sharing resources, adopting standardized or uniform methods or procedures, and sharing documents, records, information, or evidence obtained under this part, including agreements to maintain the confidentiality of information under laws, rules, or evidentiary privileges of another state, the federal government, or this state;
+
+(ii) retain attorneys, accountants, or other professionals and specialists as examiners, auditors, or investigators to conduct or assist in the conduct of examinations or investigations;
+
+(iii) use, hire, contract, or employ public or privately available analytical systems, methods, or software to examine or investigate the licensee or person subject to this part;
+
+(iv) accept and rely on examination or investigation reports by other government officials, within or outside of this state, without the loss of any privileges or confidentiality protection afforded by state or federal laws, rules, or evidentiary privileges that cover those reports;
+
+(v) accept audit reports made by an independent certified public accountant for the licensee or person subject to this part if the examination or investigation covers at least in part the same general subject matter as the audit report and may incorporate the audit report in the report of the examination, report of the investigation, or other writing of the department under this part; and
+
+(vi) assess against the licensee or person subject to this part the costs incurred by the department in conducting the examination or investigation.
+
+(c) Except as provided in 32-9-160 and subsection (9)(a)(i) of this section, the department shall treat all confidential criminal justice information as confidential unless otherwise required by law.
+
+(10) Pursuant to section 1508(d) of the Secure and Fair Enforcement for Mortgage Licensing Act, Title V of the Housing and Economic Recovery Act of 2008, Public Law 110-289, the department is authorized to:
+
+(a) supervise and enforce the provisions of this part, including the suspension, termination, revocation, or nonrenewal of a license for violation of state or federal law;
+
+(b) participate in the NMLS;
+
+(c) ensure that all mortgage broker, mortgage lender, and mortgage loan originator applicants under this part apply for state licensure and pay any required nonrefundable fees to and maintain a valid unique identifier issued by the NMLS; and
+
+(d) regularly report violations of state or federal law and enforcement actions to the NMLS. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 19, Ch. 516, L. 2003; amd. Sec. 4, Ch. 136, L. 2005; amd. Sec. 16, Ch. 498, L. 2007; amd. Sec. 31, Ch. 321, L. 2009; amd. Sec. 30, Ch. 317, L. 2011; amd. Sec. 23, Ch. 125, L. 2013; amd. Sec. 13, Ch. 24, L. 2015; amd. Sec. 8, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-131 Repealed
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Repealed
+
+32-9-131 . Repealed. Sec. 18, Ch. 498, L. 2007.
+
+History: En. Sec. 20, Ch. 516, L. 2003.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-132 Injunctions -- receivers
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Injunctions -- Receivers
+
+32-9-132 . Injunctions -- receivers. (1) Whenever the department has reasonable cause to believe that any person is violating or is threatening to violate this part or a rule adopted under this part, the department may, in addition to all actions provided for in this part and without prejudice to those actions, seek an order requiring the person to desist or to refrain from the violation.
+
+(2) An action may be brought by the department in the district court of the first judicial district, Lewis and Clark County, to enjoin the person from engaging in or continuing the violation or from doing any act or acts in furtherance of the violation. In any action, a preliminary or final injunction may be ordered as considered proper.
+
+(3) In addition to all other means provided by law for the enforcement of a restraining order or injunction, the court in which the action is brought may impound and appoint a receiver for the property and business of the defendant, including books, papers, documents, or records pertaining to the property or business, or as much of the property or business as the court considers reasonably necessary to prevent violations of this part. The receiver, when appointed and qualified, has the powers and duties as to custody, collection, administration, winding up, and liquidation of the property and business that are conferred upon the receiver by the court.
+
+History: En. Sec. 21, Ch. 516, L. 2003.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-133 Penalties -- restitution
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Penalties -- Restitution
+
+32-9-133 . Penalties -- restitution. (1) If the department finds, after providing a 14-day written notice that includes a statement of alleged violations and a hearing or an opportunity for hearing, as provided in the Montana Administrative Procedure Act, that any person, licensee, service provider, or officer, agent, employee, or representative of the person or licensee, whether licensed or unlicensed, has violated any of the provisions of this part, has failed to comply with the rules, instructions, or orders promulgated by the department, has failed or refused to make required reports to the department, has furnished false information to the department, or has operated without a required license, the department may impose a civil penalty not to exceed $5,000 for the first violation and not to exceed $10,000 for each subsequent violation.
+
+(2) The department may issue an order:
+
+(a) requiring restitution;
+
+(b) requiring reimbursement of the department's cost in bringing the administrative action; and
+
+(c) revoking, conditioning, or suspending the right of the person or licensee, directly or through a service provider, officer, agent, employee, or representative, to do business in this state as a licensee or to engage in the mortgage broker, mortgage lender, mortgage servicer, or mortgage loan origination business.
+
+(3) Any person who directly or indirectly controls an entity liable under subsection (1), any partner, officer, director, or person occupying a similar status or performing similar functions of the entity, and any person who participates or materially aids in the violation is liable jointly and severally with and to the same extent as the person committing the violation. In addition, each person committing the violation or aiding in the violation is jointly and severally liable if the person committing the violation or aiding in the violation knew or in the exercise of reasonable care should have known of the existence of the facts by reason of which the liability is alleged to exist. There must be contribution between or among the severally liable persons.
+
+(4) The fines must be deposited in the department's account in the state special revenue fund and used to administer the provisions of this part. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 22, Ch. 516, L. 2003; amd. Sec. 17, Ch. 498, L. 2007; amd. Sec. 32, Ch. 321, L. 2009; amd. Sec. 31, Ch. 317, L. 2011; amd. Sec. 24, Ch. 125, L. 2013; amd. Sec. 9, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-134 License renewal -- rulemaking
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## License Renewal -- Rulemaking
+
+32-9-134 . License renewal -- rulemaking. (1) All persons licensed under this part are required to renew their licenses by December 31 of each year.
+
+(2) A renewal application for a mortgage broker, mortgage lender, mortgage servicer, or mortgage loan originator must demonstrate that:
+
+(a) the licensee continues to meet the standards for licensure under this part;
+
+(b) a mortgage loan originator has satisfied annual continuing education requirements pursuant to 32-9-118 ; and
+
+(c) the licensee has paid all required fees for renewal of the license, all outstanding examination fees and investigation fees, and any civil penalties.
+
+(3) Any license not renewed by December 31 expires on December 31. The department may adopt rules regarding requirements for renewal applications and the procedures for the reinstatement of expired licenses consistent with the standards established by the NMLS.
+
+History: En. Sec. 12, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-135 Independent contractor entity -- responsible individual -- loan processor or underwriter
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Independent Contractor Entity -- Responsible Individual -- Loan Processor Or Underwriter
+
+32-9-135 . Independent contractor entity -- responsible individual -- loan processor or underwriter. (1) An independent contractor entity may not offer or engage in clerical or support duties with respect to any dwelling or residential real estate in this state unless the independent contractor entity obtains and maintains a valid mortgage broker license through the NMLS.
+
+(2) An independent contractor entity shall apply for a mortgage broker license through the NMLS for its main office and for every branch office where clerical or support duties are conducted.
+
+(3) An independent contractor entity shall designate a responsible individual for each main office and each branch office. The responsible individual must be an employee of the independent contractor entity.
+
+(4) The responsible individual is responsible for the operation of the business at the responsible individual's place of employment under the responsible individual's full charge, supervision, and control.
+
+(5) An independent contractor entity is responsible for the conduct and omissions of its employees, agents, and independent contractors, including for violations of federal or state laws, rules, or regulations.
+
+(6) A responsible individual is responsible for conduct that violates federal or state laws, rules, or regulations. The responsible individual's responsibility includes conduct by the responsible individual and each employee and agent of the independent contractor entity at the location that the responsible individual manages.
+
+(7) If the responsible individual ceases to act in that capacity, the independent contractor entity shall within 15 days designate as responsible individual another individual who is a licensed or registered mortgage loan originator and shall submit information to the NMLS establishing that the subsequent responsible individual is in compliance with the provisions of this part.
+
+(8) If the employment of a responsible individual is terminated, the independent contractor entity shall remove the sponsorship of the responsible individual on the NMLS within 5 business days of the termination.
+
+(9) An individual who is employed by an independent contractor entity and who performs only clerical or support duties and does so at the direction of and subject to the supervision and instruction of a responsible individual is not required to be licensed under this part.
+
+History: En. Sec. 12, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-136 through 32-9-140 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Through 32-9-140 Reserved
+
+32-9-136 through 32-9-140 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-141 Investigations by department -- subpoenas -- oaths -- examination of witnesses and evidence
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Investigations By Department -- Subpoenas -- Oaths -- Examination Of Witnesses And Evidence
+
+32-9-141 . Investigations by department -- subpoenas -- oaths -- examination of witnesses and evidence. (1) For the purposes of this part, the department or the department's authorized representatives must be given free access to the offices and places of business and files of all licensees and their service providers. The department may investigate any matter, upon complaint or otherwise, if it appears that a person has engaged in or offered to engage in any act or practice that is in violation of any provision of this part or any rule adopted or order issued by the department pursuant to this part.
+
+(2) The department may issue subpoenas to compel the attendance of witnesses and the production of documents, papers, books, records, and other evidence before it in any matter over which it has jurisdiction, control, or supervision pertaining to this part. The department may administer oaths and affirmations to a person whose testimony is required.
+
+(3) If a person refuses to obey a subpoena or to give testimony or produce evidence as required by the subpoena, a judge of the district court of Lewis and Clark County or the county in which the licensed premises are located may, upon application and proof of the refusal, issue a subpoena or subpoena duces tecum for the witness to appear before the department to give testimony and produce evidence as may be required. The clerk of court shall then issue the subpoena, as directed, under the seal of the court, requiring the person to whom it is directed to appear at the time and place designated in the subpoena.
+
+(4) If a person served with a subpoena refuses to obey the subpoena or to give testimony or produce evidence as required by the subpoena, the department may proceed under the contempt provisions of Title 3, chapter 1, part 5.
+
+(5) Failure to comply with the requirements of a court-ordered subpoena is punishable pursuant to 45-7-309 .
+
+History: En. Sec. 13, Ch. 498, L. 2007; amd. Sec. 10, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-142 Cease and desist orders
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Cease And Desist Orders
+
+32-9-142 . Cease and desist orders. (1) If it appears to the department that a person has engaged in or is about to engage in any act or practice constituting a violation of any provision of this part or any rule adopted or order issued by the department pursuant to this part, the department may issue an order directing the person to cease and desist from continuing the act or practice after reasonable notice and opportunity for a hearing. The order may apply only to the alleged act or practice constituting a violation of this chapter. The department may issue a temporary order pending the hearing that:
+
+(a) remains in effect until 10 days after the hearings examiner issues proposed findings of fact and conclusions of law and a proposed order; or
+
+(b) becomes final if the person to whom notice is addressed does not request a hearing within 10 days after receipt of the notice.
+
+(2) A violation of an order issued pursuant to this section is subject to the penalty provisions of this part.
+
+History: En. Sec. 14, Ch. 498, L. 2007.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-143 and 32-9-144 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## And 32-9-144 Reserved
+
+32-9-143 and 32-9-144 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-145 Escrow fund
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Escrow Fund
+
+32-9-145 . Escrow fund. (1) An escrow fund authorized for any purpose by a mortgage loan contract is subject to applicable state and federal requirements. Money received from a borrower by a mortgage lender or mortgage servicer licensed under this part must be considered as held in trust immediately upon receipt. The mortgage lender or mortgage servicer shall place escrow funds in a depository institution prior to the end of the third business day following their receipt.
+
+(2) An escrow fund account must be a separate account established to hold only borrowers' funds. The account must be designated and maintained for the benefit of borrowers. Escrow funds may not be commingled with any other funds.
+
+(3) Escrow funds must be kept in the segregated account until disbursement. Money maintained in an escrow fund account is exempt from execution, attachment, or garnishment.
+
+(4) A licensee may not encumber the corpus of an escrow fund account or commingle other operating funds with account funds.
+
+(5) An escrow fund account may be used only for:
+
+(a) a payment authorized by the borrower or the mortgage loan contract or required by federal or state law;
+
+(b) a refund to the borrower;
+
+(c) transfer to a depository institution;
+
+(d) transfer to the appropriate mortgage lender or mortgage servicer in the case of a transfer of servicing;
+
+(e) a purpose authorized by the mortgage loan contract; or
+
+(f) purposes of complying with an order issued by the commissioner or a court.
+
+(6) Accounting for escrow funds must be performed in compliance with the aggregate accounting rules established in regulation X, 24 CFR 3500, and in compliance with 71-1-115 . (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 23, Ch. 321, L. 2009; amd. Sec. 32, Ch. 317, L. 2011.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-146 and 32-9-147 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## And 32-9-147 Reserved
+
+32-9-146 and 32-9-147 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-148 Disclosure of mortgage costs by mortgage lender
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Disclosure Of Mortgage Costs By Mortgage Lender
+
+32-9-148 . Disclosure of mortgage costs by mortgage lender. (1) A mortgage lender shall disclose the terms of the loan to the borrower in compliance with the disclosure requirements of the federal Real Estate Settlement Procedures Act of 1974, 12 U.S.C. 2601, et seq., the federal Truth in Lending Act, 15 U.S.C. 1601, et seq., and any regulations promulgated under those acts.
+
+(2) A mortgage lender shall disclose the terms of any prepayment penalty on the mortgage loan, including the amount of the prepayment penalty or the formula for calculating the prepayment penalty. A mortgage lender shall comply with federal laws and rules regarding prepayment penalties.
+
+(3) A licensed mortgage lender may not require a borrower to pay any fees or charges prior to the mortgage loan closing, except:
+
+(a) charges to be incurred by the mortgage lender on behalf of the borrower for services from third parties necessary to process the application, such as credit reports and appraisals;
+
+(b) an application fee;
+
+(c) an interest rate lock-in fee if the borrower is provided an interest rate lock-in agreement, the terms of which must include but are not limited to:
+
+(i) the expiration date of the interest rate lock-in agreement;
+
+(ii) the principal amount of the mortgage loan, the term of the mortgage loan, and identification of the residential real estate;
+
+(iii) the initial interest rate and the discount points to be paid; and
+
+(iv) the amounts and payment terms of the interest rate lock-in, along with a statement as to whether the fee is refundable and the terms and conditions necessary to obtain a refund; and
+
+(d) a loan commitment fee, upon approval of the mortgage loan application, if the borrower is provided with a loan commitment in writing that is signed by the mortgage lender and the borrower and the terms include the terms and conditions of the mortgage loan as well as the terms and conditions of the loan commitment, including but not limited to:
+
+(i) the time period during which the loan commitment is irrevocable and may be accepted by the borrower, which may not be less than 7 calendar days from the date of the loan commitment or the date of mailing, whichever is later;
+
+(ii) the amount and payment terms of the loan commitment fee, along with a statement as to whether the fee is refundable and the terms and conditions necessary to obtain a refund;
+
+(iii) the expiration date of the loan commitment;
+
+(iv) conditions precedent to closing; and
+
+(v) the terms and conditions, if any, for obtaining a refund of fees for third-party services or arranging for the transfer of third-party service work products to another mortgage lender.
+
+(4) Any amount collected under subsection (3) in excess of the actual costs must be returned to the borrower within 60 days after rejection, withdrawal, or closing.
+
+(5) (a) Except as provided in subsection (5)(b), fees or charges collected pursuant to this section, other than fees for third-party services collected pursuant to subsection (3)(a), must be refunded if a valid loan commitment is not produced or if closing does not occur.
+
+(b) Applicable fees may be retained by the licensee in accordance with the terms of the loan commitment upon the licensee's ability to demonstrate any of the following:
+
+(i) the borrower withdraws the mortgage loan application after the lender has issued a loan commitment on the same terms and conditions disclosed to the borrower on the most recent good faith estimate;
+
+(ii) the borrower has made a material misrepresentation or omission on the mortgage loan application; or
+
+(iii) the borrower has failed to provide documentation necessary to the processing or closing of the mortgage loan application and closing does not occur without fault of the lender. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 24, Ch. 321, L. 2009; amd. Sec. 33, Ch. 317, L. 2011.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-149 Use of name -- advertising
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Use Of Name -- Advertising
+
+32-9-149 . Use of name -- advertising. (1) A licensee engaged in a business regulated by this part may not operate under a name other than the name licensed by the department.
+
+(2) A licensee may not:
+
+(a) advertise that an applicant has unqualified access to credit without disclosing that material limitations on the availability of credit may exist, such as the percentage required as a down payment, that a higher interest rate or points could be required, or that restrictions as to the maximum principal amount of the mortgage loan offered could apply;
+
+(b) advertise a mortgage loan with a prevailing interest rate indicated in the advertisement unless the advertisement specifically states that the interest rate could change or not be available at the time of commitment or closing;
+
+(c) advertise mortgage loans, including interest rates, margins, discounts, points, fees, commissions, or other material information, including material limitations on the mortgage loans, unless the licensee is able to make or broker the offered mortgage loans to a reasonable number of qualified applicants;
+
+(d) engage in false, deceptive, or misleading advertising; or
+
+(e) falsely advertise or misuse names in violation of 18 U.S.C. 709.
+
+(3) The department may adopt rules to define false, deceptive, or misleading advertising.
+
+(4) In any printed, published, e-mail, or internet advertisement for the provision of services, the following information must be included:
+
+(a) a name and unique identifier for a mortgage loan originator advertising as an individual; or
+
+(b) the name and unique identifier only of the licensed entity when the licensed entity is advertising on its own behalf or as an entity with one or more mortgage loan originators listed.
+
+(5) The department may adopt rules to establish requirements for licensee advertising using the internet or any electronic format.
+
+History: En. Sec. 13, Ch. 125, L. 2013; amd. Sec. 11, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-150 Unique identifier for mortgage brokers, mortgage lenders, mortgage servicers, mortgage loan originators, and registered mortgage loan originators
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Unique Identifier For Mortgage Brokers, Mortgage Lenders, Mortgage Servicers, Mortgage Loan Originators, And Registered Mortgage Loan Originators
+
+32-9-150 . Unique identifier for mortgage brokers, mortgage lenders, mortgage servicers, mortgage loan originators, and registered mortgage loan originators. (1) Each licensed mortgage broker, mortgage lender, mortgage servicer, and mortgage loan originator shall post the mortgage broker's, mortgage lender's, mortgage servicer's, or mortgage loan originator's unique identifier in a conspicuous place within the office where the licensee principally transacts business.
+
+(2) The department shall provide a link to the consumer access portion of the NMLS on the department's website. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 28, Ch. 321, L. 2009; amd. Sec. 35, Ch. 317, L. 2011; amd. Sec. 25, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-151 Mortgage call reports
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Call Reports
+
+32-9-151 . Mortgage call reports. (1) Each licensee shall submit to the NMLS reports of condition, which must be in the form and must contain information that the NMLS may require.
+
+(2) Each mortgage loan originator shall ensure that all residential mortgage loans that close as a result of the mortgage loan originator's loan origination activities are included in the report of condition submitted to the NMLS. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 29, Ch. 321, L. 2009; amd. Sec. 36, Ch. 317, L. 2011; amd. Sec. 26, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-152 Electronic record as original document
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Electronic Record As Original Document
+
+32-9-152 . Electronic record as original document. Any document or record that is required to be signed and that is filed in this state as an electronic record through the NMLS and any other electronic record filed through the NMLS must be considered a valid original document upon reproduction to paper form by the department.
+
+History: En. Sec. 19, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-153 and 32-9-154 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## And 32-9-154 Reserved
+
+32-9-153 and 32-9-154 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-155 Nationwide mortgage licensing system information challenge process
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Nationwide Mortgage Licensing System Information Challenge Process
+
+32-9-155 . Nationwide mortgage licensing system information challenge process. The department shall establish a process under which mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators may challenge information entered into the NMLS by the department. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 30, Ch. 321, L. 2009; amd. Sec. 27, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-156 through 32-9-159 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Through 32-9-159 Reserved
+
+32-9-156 through 32-9-159 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-160 Confidentiality
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Confidentiality
+
+32-9-160 . Confidentiality. (1) (a) Except as otherwise provided in section 1512 of the Secure and Fair Enforcement for Mortgage Licensing Act, Title V of the Housing and Economic Recovery Act of 2008, Public Law 110-289, the requirements under federal law, the Montana constitution, or Montana law regarding the privacy or confidentiality of any information or material provided to the NMLS and any privilege arising under federal or state law, including the rules of a federal or state court, pertaining to the information or material continue to apply to the information or material after the information or material has been disclosed to the NMLS.
+
+(b) Information and material may be shared with all state and federal financial services regulatory agencies and with the board of governors of the federal reserve system without the loss of confidentiality protections or the loss of privilege provided by federal law, the Montana constitution, or Montana law.
+
+(2) The department may disclose to a licensee information about a service provider of the licensee.
+
+(3) The department may enter into agreements or sharing arrangements with other governmental agencies, the conference of state bank supervisors, the American association of residential mortgage regulators, or associations representing governmental agencies as established by rule of the department.
+
+(4) Information or material subject to confidentiality or a privilege under subsection (1) is not subject to:
+
+(a) disclosure under a federal or state law governing disclosure to the public of information held by an officer or an agency of the federal government or the respective state; or
+
+(b) subpoena, discovery, or admission into evidence in any private civil action or administrative process unless, with respect to any privilege held by the NMLS concerning the information or material, the person to whom the information or material pertains waives, in whole or in part, that privilege.
+
+(5) Montana law relating to the disclosure of confidential supervisory information or information or material described in subsection (1) that is inconsistent with subsection (1) is superseded by the requirements of section 1512 of the Secure and Fair Enforcement for Mortgage Licensing Act, Title V of the Housing and Economic Recovery Act of 2008, Public Law 110-289.
+
+(6) Examination reports, information contained in examination reports, and examiners' work papers are confidential material that retain their status as trade secrets or confidential proprietary information of the entities that are the subject of the reports despite having been compelled to be produced to the state for examination purposes. Confidential material is not subject to public inspection, subpoena, or discovery. To the extent that examination reports, work papers, and other confidential material contain personal financial information and personal identification information of individuals, those individuals retain a reasonable expectation of privacy in their personal financial or personal identification information, and although filed with the department as provided in this part, that information is not subject to public inspection, subpoena, or discovery except as directed by a court of law.
+
+(7) This section does not apply to information or material relating to the employment history of and publicly adjudicated disciplinary and enforcement actions against mortgage brokers, mortgage lenders, mortgage servicers, and mortgage loan originators included in the NMLS that is available for public access. (See part compiler's comment regarding contingent suspension.)
+
+History: En. Sec. 33, Ch. 321, L. 2009; amd. Sec. 37, Ch. 317, L. 2011; amd. Sec. 28, Ch. 125, L. 2013; amd. Sec. 12, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-161 through 32-9-164 reserved
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Through 32-9-164 Reserved
+
+32-9-161 through 32-9-164 reserved.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-165 Types of licenses
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Types Of Licenses
+
+32-9-165 . Types of licenses. (1) The four types of licenses under this part are mortgage broker licenses, mortgage lender licenses, mortgage servicer licenses, and mortgage loan originator licenses.
+
+(2) A mortgage broker license may be issued to an entity that meets the requirements of 32-9-112 , 32-9-113 , 32-9-116 , 32-9-117 , 32-9-122 , and 32-9-123 and employs at least one Montana-licensed mortgage loan originator.
+
+(3) A mortgage lender license may be issued to an entity that meets the requirements of 32-9-112 , 32-9-113 , 32-9-116 , 32-9-117 , 32-9-122 , and 32-9-123 and employs at least one Montana-licensed mortgage loan originator.
+
+(4) A mortgage servicer license may be issued to an entity that meets the requirements of 32-9-112 , 32-9-113 , 32-9-117 , and 32-9-123 .
+
+(5) A mortgage loan originator license may be issued to an individual who meets the requirements of 32-9-107 , 32-9-109 , 32-9-110 , 32-9-112 , 32-9-116 , and 32-9-117 and is sponsored by a Montana-licensed mortgage broker or mortgage lender.
+
+(6) A de novo inactive license may be issued to a mortgage loan originator that has met all the requirements for licensure except sponsorship.
+
+(7) A de novo inactive license may be issued to an entity that has met all the requirements for licensure except employment of at least one Montana-licensed mortgage loan originator.
+
+(8) Business may not be conducted under a de novo inactive license.
+
+(9) A Montana-licensed entity may have one or more branch offices if the entity meets the requirements of 32-9-122 and has paid the fee required under 32-9-117 .
+
+(10) Licenses under this part may not be assigned or transferred.
+
+History: En. Sec. 8, Ch. 317, L. 2011; amd. Sec. 29, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-166 Reports
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Reports
+
+32-9-166 . Reports. (1) A licensee shall file a written report with the department through the NMLS within 30 business days of any material change to the information provided in a licensee's application.
+
+(2) A licensee shall file a written report with the department within 1 business day after the licensee has reason to know of the occurrence of any of the following:
+
+(a) the filing of a petition by or against the licensee under the United States Bankruptcy Code, 11 U.S.C. 101, et seq., for bankruptcy or reorganization;
+
+(b) the filing of a petition by or against the licensee for receivership, the commencement of any other judicial or administrative proceeding for the licensee's dissolution or reorganization, or the making of a general assignment for the benefit of the licensee's creditors;
+
+(c) the licensee's decision to cease doing business for any reason;
+
+(d) the commencement of a proceeding to revoke or suspend the licensee's license in a state in which the licensee engages in business or is licensed;
+
+(e) the cancellation or other impairment of the licensee's or an exempt company's bond; or
+
+(f) a felony conviction of the licensee, employee of a licensee, or control person of a licensee.
+
+(3) A licensee shall file a written report with the department through the NMLS within 15 business days after the licensee has reason to know of the occurrence of any of the following:
+
+(a) fraud, theft, or conversion by a borrower against the licensee;
+
+(b) fraud, theft, or conversion by a licensee;
+
+(c) fraud, theft, or conversion by an employee or independent contractor of a licensee;
+
+(d) violation of a provision of 32-9-124 ;
+
+(e) the discharge of any employee or termination of an independent contractor for dishonest or fraudulent acts; or
+
+(f) any administrative, civil, or criminal action initiated against the licensee or any of its control persons by any government entity.
+
+(4) (a) In the absence of malice, fraud, or bad faith, a person may not be subjected to civil liability arising from the filing of a complaint with the department or furnishing of other information required by this section or required by the department under the authority granted in this section.
+
+(b) In the absence of malice, fraud, or bad faith, a civil cause of action of any nature may not be brought against a person for any information:
+
+(i) relating to suspected prohibited acts and furnished to or received from law enforcement officials, their agents, or employees or furnished to or received from other regulatory or licensing authorities;
+
+(ii) furnished to or received from other persons subject to the provisions of this part; or
+
+(iii) furnished in complaints filed with the department.
+
+History: En. Sec. 21, Ch. 317, L. 2011; amd. Sec. 14, Ch. 24, L. 2015.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-167 Change of control
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Change Of Control
+
+32-9-167 . Change of control. (1) Without the prior approval of the department, it is unlawful for an action to be taken that results in a change of control of an entity licensed under this part. Prior to a change of control of a licensed entity, a person seeking to acquire control shall apply for an amendment to the license or a new license as required by the NMLS and pay all applicable fees.
+
+(2) The department shall approve or disapprove the application for an amendment or new license in accordance with the provisions of this part.
+
+History: En. Sec. 22, Ch. 317, L. 2011; amd. Sec. 30, Ch. 125, L. 2013.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-168 Mortgage lender prohibitions
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Lender Prohibitions
+
+32-9-168 . Mortgage lender prohibitions. A mortgage lender may not:
+
+(1) cause or require a borrower to obtain property insurance coverage in an amount that exceeds the replacement cost of the improvements as established by the property insurer;
+
+(2) disburse the mortgage loan proceeds to a closing agent in any form other than, as applicable:
+
+(a) direct deposit to a borrower's account;
+
+(b) wire transfer;
+
+(c) bank or certified check;
+
+(d) attorney's check drawn on a trust account; or
+
+(e) other form as specifically authorized by applicable law;
+
+(3) disburse the proceeds of a mortgage loan without sufficient collected funds on hand at the time of the disbursement in the account upon which the funds are drawn;
+
+(4) fail to disburse funds in accordance with a loan commitment to make a mortgage loan that was accepted by the borrower;
+
+(5) fail to take the actions required to effect a release of the lender's security interest in the property as described in 71-1-212 ;
+
+(6) advertise that a mortgage applicant will have unqualified access to credit without disclosing what material limitations on the availability of credit exist, such as the percentage of downpayment required, that a higher rate or points could be required, or that restrictions as to the maximum principal amount of the mortgage loan offered could apply;
+
+(7) advertise a mortgage loan for which a prevailing rate is indicated in the advertisement unless the advertisement specifically states that the expressed rate could change or not be available at commitment or closing;
+
+(8) advertise mortgage loans, including rates, margins, discounts, points, fees, commissions, or other material information, including material limitations on mortgage loans, unless the person is able to make advertised mortgage loans to a reasonable number of qualified applicants; or
+
+(9) falsely advertise or misuse names in violation of 18 U.S.C. 709 or 32-1-402 .
+
+History: En. Sec. 24, Ch. 317, L. 2011.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-169 Mortgage servicer prohibitions
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Servicer Prohibitions
+
+32-9-169 . Mortgage servicer prohibitions. A mortgage servicer may not:
+
+(1) fail to comply with the mortgage loan servicing transfer, escrow account administration, or borrower inquiry response requirements imposed by the Real Estate Settlement Procedures Act of 1974, 12 U.S.C. 2601, et seq., and regulations adopted under that act;
+
+(2) fail to comply with applicable state and federal laws, rules, and regulations related to mortgage servicing;
+
+(3) fail to provide written notice to a borrower upon taking action to place hazard, homeowner's, or flood insurance on the mortgaged property or to place the insurance when the mortgage servicer knows or has reason to know that there is insurance in effect;
+
+(4) place hazard, homeowner's, or flood insurance on a mortgaged property for an amount that exceeds either the value of the insurable improvements or the last-known coverage amount of insurance;
+
+(5) fail to provide to the borrower a refund of unearned premiums paid by a borrower or charged to the borrower for hazard, homeowner's, or flood insurance placed by a mortgage lender or mortgage servicer if the borrower provides reasonable proof that the borrower has obtained coverage so that the forced placement is no longer necessary and the property is insured. If the borrower provides reasonable proof within 12 months of the placement that no lapse in coverage occurred so that the forced placement was not necessary, the mortgage servicer shall refund the entire premium.
+
+(6) fail to make all payments from any escrow account held for the borrower for insurance, taxes, and other charges with respect to the property in a timely manner so as to ensure that late penalties are not assessed or other negative consequences do not result regardless of whether the loan is delinquent unless there are not sufficient funds in the account to cover the payments and the mortgage servicer has a reasonable basis to believe that recovery of the funds will not be possible.
+
+History: En. Sec. 25, Ch. 317, L. 2011; amd. Sec. 15, Ch. 24, L. 2015; amd. Sec. 13, Ch. 275, L. 2017.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-170 Mortgage servicer duties
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Servicer Duties
+
+32-9-170 . Mortgage servicer duties. In addition to any duties imposed by federal law or regulations or the common law, a mortgage servicer shall:
+
+(1) safeguard and account for any money handled for the borrower;
+
+(2) follow reasonable and lawful instructions from the borrower;
+
+(3) act with reasonable skill, care, and diligence;
+
+(4) comply with the servicing standards set by the department by rule;
+
+(5) file with the department a complete, current schedule of the ranges of costs and fees the mortgage servicer charges borrowers for servicing-related activities with the mortgage servicer's application and with any supplemental filings made as often as the schedule of costs and fees is amended;
+
+(6) file with the department upon request a report in a form and format set forth by the department by rule detailing the mortgage servicer's activities in this state;
+
+(7) at the time the mortgage servicer accepts assignment of servicing rights for a mortgage loan, disclose any notice required under federal law or regulation; and
+
+(8) in the event of a delinquency or other act of default on the part of the borrower, act in good faith to inform the borrower of the facts concerning the loan and the nature and extent of the delinquency or default and, if the borrower replies, negotiate with the borrower, subject to the mortgage servicer's duties and obligations under the mortgage servicing contract, if any, to attempt a resolution or workout pertaining to the delinquency or default.
+
+History: En. Sec. 34, Ch. 317, L. 2011; amd. Sec. 31, Ch. 125, L. 2013; amd. Sec. 16, Ch. 24, L. 2015; amd. Sec. 13, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-171 Mortgage servicer capital requirements
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Servicer Capital Requirements
+
+32-9-171 . Mortgage servicer capital requirements. (1) The following definitions apply to this section:
+
+(a) "Liquidity" means unrestricted cash and cash equivalents, investment grade securities that are available for sale or held for trade, and unused and available portion of committed servicing advance lines.
+
+(b) "Operating reserves" are funds set aside in anticipation of future payments or obligations and are included in liquidity.
+
+(c) "Tangible net worth" means total equity minus receivables due from affiliated entities, minus goodwill and other intangible assets, and minus the carrying value of pledged assets net of the associated liabilities of the pledged assets. Tangible net worth does not include money held in borrower escrow accounts.
+
+(2) A mortgage servicer operating as an approved servicer by a government-sponsored enterprise shall maintain liquidity, operating reserves, and tangible net worth that meet the standards set by the government-sponsored enterprise. If approved by more than one government-sponsored enterprise, the mortgage servicer must meet the highest standard of the government-sponsored enterprises for which it is approved. The department may define by rule the list of government-sponsored enterprises.
+
+(3) (a) A mortgage servicer with a portfolio of only nongovernment-sponsored enterprise loans shall maintain a minimum tangible net worth of $1 million or maintain a $1 million surety bond.
+
+(b) A mortgage servicer with a portfolio of nongovernment-sponsored enterprise loans shall maintain liquidity, including operating reserves, of 0.00035 times the unpaid principal balance of the portfolio.
+
+(4) A mortgage servicer with 25 or fewer loans, a mortgage servicer that is wholly owned and controlled by one or more depository institutions regulated by a state or federal banking agency, or a mortgage servicer that is also licensed as an escrow business may apply to the department to waive or adjust one or more of the capital requirements in subsections (2) and (3). In considering such a request, the department will consider whether the mortgage servicer has a positive net worth and adequate operating reserves.
+
+(5) The continuous maintenance of the minimum liquidity, operating reserves, and tangible net worth required under this section is necessary for continued licensure under this part. Failure to meet or maintain these minimum standards may constitute grounds for denial of an application, issuance of a cease and desist order, license suspension, or license revocation.
+
+History: En. Sec. 1, Ch. 65, L. 2019.
+
+- TITLE 32
+
+- CHAPTER 9
+
+- Part 1
+
+- 32-9-172 Mortgage lender net worth requirement
+
+## Montana Code Annotated 2019
+
+##### TITLE 32. FINANCIAL INSTITUTIONS
+
+#### CHAPTER 9. RESIDENTIAL MORTGAGE BROKERS, LENDERS, SERVICERS, AND LOAN ORIGINATORS
+
+### Part 1. Montana Mortgage Act
+
+## Mortgage Lender Net Worth Requirement
+
+32-9-172 . Mortgage lender net worth requirement. (1) A mortgage lender shall continuously maintain the minimum net worth required by this section.
+
+(2) A mortgage lender must have a minimum net worth of $250,000 and submit evidence that establishes compliance with this section. Evidence of net worth must include submission of recent financial statements accompanied by a written statement by an independent certified public accountant attesting that the accountant has reviewed the financial statements in accordance with generally accepted accounting principles.
+
+(3) If the net worth of a mortgage lender falls below the minimum net worth set forth in subsection (2), the licensee shall provide a plan, subject to approval of the department, to increase the licensee's net worth to an amount in conformance with this section. Submission of a plan under this section must be made within 30 business days of service of a notice from the department that the licensee is not in compliance with subsection (2). A plan that is not timely submitted or that is not approved by the department may result in denial of the application, issuance of a cease and desist order, license suspension, or license revocation.
+
+(4) Maintenance of the minimum net worth specified under this section is a requirement for continued licensure. Failure to meet or maintain the minimum net worth standards under this part may constitute grounds for the denial of an application, issuance of a cease and desist order, license suspension, or license revocation.
+
+History: En. Sec. 2, Ch. 65, L. 2019.
