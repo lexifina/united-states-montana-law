@@ -1,0 +1,28 @@
+# Laws of Montana 2023, Chapter 20 (HB 59)
+
+CHAPTER NO. 20
+[HB 59]
+AN ACT REVISING LAWS RELATED TO FUNDING FOR THE LIVESTOCK
+LOSS BOARD AND THE DEPARTMENT OF LIVESTOCK; DELAYING
+TERMINATION OF THE FUNDING OF PROGRAMS CONTINGENCY;
+DELAYING TERMINATION OF THE STATUTORY APPROPRIATION OF
+FUNDS IN THE LIVESTOCK LOSS MITIGATION RESTRICTED ACCOUNT;
+DELAYING TERMINATION OF THE STATUTORY APPROPRIATION OF
+FUNDS IN THE LIVESTOCK LOSS REDUCTION RESTRICTED ACCOUNT;
+DELAYING TERMINATION OF THE STATUTORY APPROPRIATION OF
+FUNDS IN THE PREDATORY ANIMAL SPECIAL REVENUE ACCOUNT;
+AMENDING SECTION 13, CHAPTER 339, LAWS OF 2011, SECTION 5,
+CHAPTER 284, LAWS OF 2017, AND SECTION 8, CHAPTER 284, LAWS OF
+2017; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE.
+Be it enacted by the Legislature of the State of Montana:
+Section 1. Section 13, Chapter 339, Laws of 2011, is amended to read:
+“Section 13. Termination. [Sections 1(3), 2(3), and 7] terminate June
+30, 2017 2029.”
+Section 2. Section 5, Chapter 284, Laws of 2017, is amended to read:
+“Section 5. Section 13, Chapter 339, Laws of 2011, is amended to read:
+“Section 13. Termination. [Sections 1(3), 2(3), and 7] terminate June
+30, 2017 2023 2029.””
+Section 3. Section 8, Chapter 284, Laws of 2017, is amended to read:
+“Section 8. Termination. [This act] terminates June 30, 2023 2029.”
+Section 4. Effective date. [This act] is effective on passage and approval.
+Approved February 28, 2023
