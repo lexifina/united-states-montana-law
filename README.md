@@ -17,7 +17,7 @@ The Constitution of Montana and the Montana Code Annotated as a git repository: 
 | `title-35-corporations/`, `title-45-crimes/`, `title-70-property/` | Titles 35, 45 and 70 | 1 or more | Same |
 | `title-*/` | Every other title of the Montana Code Annotated, one folder per title | 2 or more | The 2023 edition (from 2023-10-01), the 2025 edition (from 2025-10-01), and forms printed to take effect later, on their days |
 
-Titles are added in parts from 10 November 2026, as they are retrieved; `data/versions.json` lists what each commit holds. Session laws and administrative rules are not in it.
+Titles are added in parts from 10 November 2026, as they are retrieved; `data/versions.json` lists what each commit holds. Since 2026-11-30 it also holds session laws (`session-laws/`), the Administrative Rules of Montana (`administrative-code/`) and the Montana Administrative Register (`register/`).
 
 ## Where the text comes from
 
