@@ -1,0 +1,17 @@
+{
+  "corpus": "us/montana/acts",
+  "path": "united-states/montana/acts",
+  "name": "Montana law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Montana law",
+  "language": "en",
+  "code": "US-MT",
+  "coverage": "20,982 dated versions of 67,578 files from 1972-12-13 to 2026-12-01: constitution 170 files; code 48,230 files; session laws 4,856 files, 2007-2026; administrative code 13,900 files; register 337 files, 2025-2026; court rules 48 files; city codes (2 cities) 37 files",
+  "history": "in-force",
+  "history_from": "1972-12-13",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Montana Legislative Services Division",
+  "future_branch": "future",
+  "record_note": "Publisher: Montana Legislative Services Division. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes."
+}
